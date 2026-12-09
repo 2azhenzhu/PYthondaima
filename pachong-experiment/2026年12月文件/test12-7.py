@@ -40,10 +40,3 @@
 #     print("发送信息：呵呵呵")
 # send2('张子晓')
 
-users=['小红','赵六','李四']
-password= ['xiaohong','root','123']
-user =[
-    {'name':'小红','password':'xiaohong'},
-    {'name':'赵六','password':'root'},
-    {'name':'李四','password':'123'}
-    ]
